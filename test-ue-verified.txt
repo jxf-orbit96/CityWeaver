@@ -1,0 +1,16 @@
+[2026.12.26-03.40.52:891][  0]LogPython: CityWeaver 桂林 %s marker [de928f58] 新增 7 更新 0 未变 0 保护 0 保留旧对象 0 失败 0
+[2026.12.26-03.40.52:892][  0]LogPython: CityWeaver 桂林 %s marker [de928f58] 新增 0 更新 0 未变 7 保护 0 保留旧对象 0 失败 0
+[2026.12.26-03.40.52:907][  0]LogPython: CW_FIRST_OK
+[2026.12.26-03.41.17:586][  0]LogPython: CityWeaver 桂林 %s marker [de928f58] 新增 0 更新 2 未变 2 保护 2 保留旧对象 1 失败 0
+[2026.12.26-03.41.17:603][  0]LogPython: CW_SECOND_OK
+[2026.12.26-03.41.57:926][  0]LogPython: CityWeaver 桂林 [e35bbc4d] 新增 390 更新 0 未变 0 保护 0 保留旧对象 0 失败 0
+[2026.12.26-03.41.57:933][  0]LogPython: CityWeaver 桂林 [e35bbc4d] 新增 0 更新 0 未变 390 保护 0 保留旧对象 0 失败 0
+[2026.12.26-03.41.58:119][  0]LogPython: GUILIN_OK
+[2026.12.26-04.02.47:736][  2]LogPython: CityWeaver 桂林 · UE5 联动示例 [e35bbc4d] 新增 0 更新 22 未变 368 保护 0 保留旧对象 0 失败 0
+[2026.12.26-04.02.48:147][  2]LogPython: CityWeaver 桂林 · UE5 联动示例 [e35bbc4d] 新增 0 更新 0 未变 390 保护 0 保留旧对象 0 失败 0
+[2026.12.26-04.02.48:249][  2]LogPython: CityWeaver 桂林 · UE5 联动示例 [e35bbc4d] 新增 0 更新 6 未变 384 保护 0 保留旧对象 0 失败 0
+[2026.12.26-04.02.48:267][  2]LogPython: CityWeaver 桂林 · UE5 联动示例 [e35bbc4d] 新增 0 更新 6 未变 384 保护 0 保留旧对象 0 失败 0
+[2026.12.26-04.02.48:267][  2]LogPython: CW_CHECK_DEMO all OK
+[2026.12.26-04.03.17:610][  2]LogPython: CityWeaver 桂林 · UE5 联动示例 [e35bbc4d] 新增 0 更新 0 未变 390 保护 0 保留旧对象 0 失败 0
+[2026.12.26-04.03.17:702][  2]LogPython: CW_VIEW_PERSIST_OK
+[2026.12.26-04.03.24:239][357]LogPython: CW_RENDER_DONE

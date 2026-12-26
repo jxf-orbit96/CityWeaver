@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>城织 CityWeaver · 城市地图编辑器</title>
+<style>/*STYLE*/</style></head><body>
+<header>
+<div class="logo"><svg width="34" height="34" viewBox="0 0 36 36" fill="none"><path d="m2 11 16-9 16 9-16 9z" fill="#73edd2"/><path d="m2 17 16 9 16-9M2 24l16 9 16-9" stroke="#73edd2" stroke-width="3.3"/><path d="m10 15.5 16-9M10 6.5l7 4" stroke="#172729" stroke-width="2.3"/></svg><b>城织</b><span>CityWeaver</span></div>
+<div class="line"></div>
+<button id="project" data-a="project"></button><small id="status"></small>
+<div class="sp"></div>
+<button data-a="undo" title="撤销 Ctrl+Z" id="undo" class="icon" data-i="undo-2"></button><button data-a="redo" title="重做 Ctrl+Y" id="redo" class="icon" data-i="redo-2"></button>
+<div class="line"></div><button data-a="import" data-i="file-up">导入</button><button data-a="save" data-i="save">保存</button>
+<button data-a="export" class="mint" data-i="box">导出 UE5</button><button data-a="help" class="icon" title="使用指南与快捷键" data-i="circle-help"></button>
+</header>
+<main>
+<aside id="left">
+<div class="row heading"><h3 data-i="layers">地图图层</h3><div class="sp"></div><button data-a="left" class="icon" data-i="panel-left" title="收起图层"></button></div>
+<div class="search"><i data-i="search"></i><input id="search" placeholder="搜索名称或 ID" autocomplete="off"><kbd>/</kbd></div>
+<div id="layerArea" class="scroll"></div>
+<div class="sp"></div>
+<div id="miniArea"><div class="row"><b>全图导航</b><div class="sp"></div><button data-a="fit" class="icon" title="缩放至全图 F" data-i="scan"></button></div><canvas id="mini" title="点击移动视野"></canvas></div>
+<div class="bottom"><button data-a="versions" data-i="history" class="wide">版本快照<span class="sp"></span><span id="vcount"></span></button></div></aside>
+<section id="center">
+<div class="bar"><button class="icon showLeft" data-a="left" data-i="panel-left" title="展开图层"></button><div id="modes" class="row"></div><div class="sp"></div><button class="icon" id="snap" data-a="snap" data-i="magnet" title="吸附到邻近节点"></button><button class="icon" data-a="view" data-i="sliders-horizontal" title="显示设置"></button><button class="icon showRight" data-a="right" data-i="panel-right" title="展开属性"></button></div>
+<div id="stage"><canvas id="map"></canvas>
+<div id="tools" class="float"></div>
+<div id="compass"><b>N</b><svg width="24" height="27" viewBox="0 0 24 28"><path d="M12 1L2 26L12 20Z" fill="#233b46"/><path d="M12 1L22 26L12 20Z" fill="#91a6aa"/></svg></div>
+<div id="zoom" class="float"><button class="icon" data-i="plus" data-a="in" title="放大"></button><button class="icon" data-i="minus" data-a="out" title="缩小"></button><button data-i="scan" data-a="fit" class="icon" title="缩放至全图 F"></button></div>
+<div id="scale"></div><div id="hint"></div><div id="legend"></div>
+<div id="toast" aria-live="polite"></div>
+</div>
+</section>
+<aside id="right"><div class="bar"><div id="tabs" class="row"></div><div class="sp"></div><button class="icon" data-a="right" data-i="panel-right" title="收起属性"></button></div><div id="info" class="scroll"></div></aside>
+</main>
+<footer><span id="total"></span><span id="cursor"></span><div class="sp"></div><span id="units">WGS 84 · 米</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a></footer>
+<dialog id="modal"><div id="modalBody"></div></dialog>
+<input id="file" type="file" hidden accept=".osm,.xml,.geojson,.json,.cwmap">
+<script>/*CODE*/</script></body></html>

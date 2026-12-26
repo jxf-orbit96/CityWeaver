@@ -1,0 +1,16 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>OSM XML reader test</title>
+<script src="./geo.js"></script>
+<pre id="output">INITIALIZING</pre>
+<script>
+try {
+const x=CWGeo.parse('<osm version="0.6"><node id="1" lat="25" lon="110"/><node id="2" lat="25.1" lon="110"/><way id="10"><nd ref="1"/><nd ref="2"/><tag k="highway" v="service"/><tag k="name" v="桂林 &amp; 王城"/></way></osm>');
+const f=x.features[0];
+if (f.type!=='road'||f.name!=='桂林 & 王城'||f.nodeIds[1]!=='2'||f.points[0][1]<=0||f.points[1][1]>=0)throw Error('XML road failed');
+let fail=false;
+try{CWGeo.parse('<osm><way></osm>')}catch{fail=true}
+if(!fail)throw Error('XML invalid input not caught');
+output.textContent='XML TEST PASS';
+}catch(e){output.textContent='FAIL: '+e.message}
+</script>
